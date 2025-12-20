@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("vuejs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb204596c6ed159f4a1f43937e5fedf4ac255392")]
 [assembly: System.Reflection.AssemblyProductAttribute("vuejs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("vuejs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
